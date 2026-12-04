@@ -39,10 +39,10 @@ agents/
 
 ## Skill
 
-### 研发场景十大热门 Skill 推荐
-
-- https://docs.trae.cn/ide_top-10-recommended-skills-for-development-scenarios
+- [研发场景十大热门 Skill 推荐](https://docs.trae.cn/ide_top-10-recommended-skills-for-development-scenarios)
   - [前端设计【frontend-design】](https://github.com/anthropics/skills/tree/main/skills/frontend-design)
   - [代码审查（前端）（frontend-code-review）](https://github.com/langgenius/dify/tree/main/.agents/skills/frontend-code-review)
   - [代码审查（通用）（code-reviewer）](https://github.com/google-gemini/gemini-cli/tree/main/.gemini/skills/code-reviewer)
   - [网页应用测试（webapp-testing）](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)
+- [figma-implement-design](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design)
+- [playwright-skill](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill)
