@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发规范"
+  short_description: "统一代码规范、中文最终状态注释、自检证据与前端待确认标记"
+  default_prompt: "使用 $development-guidelines 完成代码变更，为业务函数、公共工具和关键约束编写中文说明，同一需求多轮调整仅保留最终状态的注释，交付前核对覆盖情况并列出实际注释位置；按 TODO(ai): 规则处理前端待确认内容。"
