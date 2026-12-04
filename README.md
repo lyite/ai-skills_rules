@@ -1,6 +1,8 @@
-# .agents
+# SKILLS & RULES & AGENTS
 
-## 介绍
+## .agents
+
+### 介绍
 
 .agents/文件夹规范（AGENTS-1 Spec）由 Agentic AI 基金会维护，托管在 Linux 基金会下，目标是定义一个所有 AI 编码工具都能理解的通用配置标准。
 
@@ -10,7 +12,7 @@
 - **成熟度**：规范制定中（Work In Progress）
 - **跨工具支持**：设计目标是所有 AI Agent 工具
 
-## .agents 文件夹目录结构详解
+### .agents 文件夹目录结构详解
 
 ```sh
 agents/
@@ -34,3 +36,13 @@ agents/
     ├── .gitignore
     └── state.yaml
 ```
+
+## Skill
+
+### 研发场景十大热门 Skill 推荐
+
+- https://docs.trae.cn/ide_top-10-recommended-skills-for-development-scenarios
+  - [前端设计【frontend-design】](https://github.com/anthropics/skills/tree/main/skills/frontend-design)
+  - [代码审查（前端）（frontend-code-review）](https://github.com/langgenius/dify/tree/main/.agents/skills/frontend-code-review)
+  - [代码审查（通用）（code-reviewer）](https://github.com/google-gemini/gemini-cli/tree/main/.gemini/skills/code-reviewer)
+  - [网页应用测试（webapp-testing）](https://github.com/anthropics/skills/tree/main/skills/webapp-testing)
